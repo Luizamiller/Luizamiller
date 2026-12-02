@@ -148,3 +148,4 @@ Análise de 406 mil restaurantes do iFood (dados públicos). 44% aparecem com no
 - Tecnólogo em Análise e Desenvolvimento de Sistemas — UniFatecie (previsão: jul/2027)
 - Mestrado em Ciências, Bioquímica e Bioprospecção — UFPel (2024)
 - Bacharelado em Farmácia — UFPel (2022)
+
